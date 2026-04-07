@@ -5,13 +5,24 @@ description: Свържете се с TechBros -- компютърен и GSM с
 
 ## Как да се свържете с нас
 
+<iframe
+  width="600"
+  height="450"
+  style="border:0"
+  loading="lazy"
+  allowfullscreen
+  referrerpolicy="no-referrer-when-downgrade"
+  src="https://www.google.com/maps/embed/v1/place?key=AIzaSyCKKJ-p1APqybIh4bSfCxy4OPDCMqqW-V0
+    &q=ТЕХБРОС+-+GSM+и+Компютърен+Сервиз">
+</iframe>
+
 Имате въпрос или искате да запишете час за ремонт? Свържете се с нас по удобен за вас начин:
 
-**Телефон:** +359 88 888 8888
+**Телефон:** +359 885 21 74 17
 
-**Имейл:** info@techbros.bg
+**Имейл:** techbros@mail.bg
 
-**Адрес:** бул. Витоша 100, София 1000
+**Адрес:** Ямбол, ул. "Одрин" 5, 8600 Ямбол, България
 
 ## Работно време
 

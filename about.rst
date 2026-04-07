@@ -1,5 +1,5 @@
 ---
-title: About
+title: За нас
 description: TechBros | Компютърен сервиз
 ---
 

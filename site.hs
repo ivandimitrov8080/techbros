@@ -6,6 +6,7 @@ import Data.Char (toUpper)
 import Data.List (intercalate, nub, sortOn)
 import Data.Ord (Down (..))
 import Data.Text qualified as T
+import Data.Time.Format (TimeLocale (..), defaultTimeLocale, formatTime)
 import Debug.Trace (trace)
 import GHC.Internal.Data.Proxy (Proxy)
 import Hakyll
@@ -79,6 +80,40 @@ myReaderOptions =
 myWriterOptions :: WriterOptions
 myWriterOptions = defaultHakyllWriterOptions {writerHighlightStyle = Just codeStyle}
 
+bulgarianTimeLocale :: TimeLocale
+bulgarianTimeLocale =
+  defaultTimeLocale
+    { wDays =
+        [ ("Неделя", "Нед"),
+          ("Понеделник", "Пон"),
+          ("Вторник", "Вто"),
+          ("Сряда", "Сря"),
+          ("Четвъртък", "Чет"),
+          ("Петък", "Пет"),
+          ("Събота", "Съб")
+        ],
+      months =
+        [ ("Януари", "Яну"),
+          ("Февруари", "Фев"),
+          ("Март", "Мар"),
+          ("Април", "Апр"),
+          ("Май", "Май"),
+          ("Юни", "Юни"),
+          ("Юли", "Юли"),
+          ("Август", "Авг"),
+          ("Септември", "Сеп"),
+          ("Октомври", "Окт"),
+          ("Ноември", "Ное"),
+          ("Декември", "Дек")
+        ]
+    }
+
+-- | Parses dates with the default (English) locale but formats with Bulgarian locale.
+bulgarianDateField :: String -> String -> Context a
+bulgarianDateField key format = field key $ \i -> do
+  time <- getItemUTC defaultTimeLocale (itemIdentifier i)
+  pure $ formatTime bulgarianTimeLocale format time
+
 humanizeSlug :: String -> String
 humanizeSlug = unwords . map cap . words . map (\c -> if c == '-' then ' ' else c)
   where
@@ -87,7 +122,7 @@ humanizeSlug = unwords . map cap . words . map (\c -> if c == '-' then ' ' else 
 
 postCtx :: Context String
 postCtx =
-  dateField "date" "%B %e, %Y"
+  bulgarianDateField "date" "%e %B, %Y"
     <> defaultContext
 
 categoryCtx :: Tags -> Context String
@@ -168,7 +203,7 @@ main = hakyllWith cfg $ do
       let archiveCtx =
             listField "posts" postCtx (pure posts)
               <> listField "categories" (categoryCtx categories) (pure categoryItems)
-              <> constField "title" "Archives"
+              <> constField "title" "Архив"
               <> constField "description" (T.unpack $ cfgDefaultDescription cfg)
               <> defaultContext
 

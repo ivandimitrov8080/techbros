@@ -45,7 +45,7 @@ readConfig = do
   glueHost <- pack <$> getEnvDefault "GLUE_HOST" "localhost"
   environment <- pack <$> getEnvDefault "GLUE_ENV" "production"
   staticFiles <- pack <$> getEnvDefault "GLUE_STATIC" (currentDir ++ "/_site")
-  defaultDescription <- pack <$> getEnvDefault "GLUE_DEFAULT_DESCRIPTON" "Software Development journal with logs on Java, TypeScript, NixOS, Haskell, Elm..."
+  defaultDescription <- pack <$> getEnvDefault "GLUE_DEFAULT_DESCRIPTON" "Компютърен и GSM сервиз ТехБрос"
   mPoolSz <- lookupEnv "PGPOOLSIZE"
   jwtExpiry <- lookupEnv "JWT_EXPIRY"
   gluePort <- lookupEnv "GLUE_PORT"

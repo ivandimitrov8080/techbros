@@ -1,7 +1,6 @@
 ---
-title: Contact
-description: Get expert software development advice from a real person
+title: Контакт
+description: Получете експертен съвет за софтуерна разработка от реален човек
 ---
 
-I live in a small hut in the mountains of Kumano Kodō on Kii Hantō and would not
-like to be contacted.
+Живея в малка колиба в планините на Кумано Кодо на Кии Ханто и не бих искал да бъда търсен.

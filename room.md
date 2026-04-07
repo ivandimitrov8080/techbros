@@ -1,6 +1,6 @@
 ---
-title: Room
-description: Lab room for tests
+title: Стая
+description: Лаборатория за тестове
 ---
 
 <div id="myapp"></div>

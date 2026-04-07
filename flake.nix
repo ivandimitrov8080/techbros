@@ -41,7 +41,7 @@
         in
         {
           default = stdenv.mkDerivation {
-            name = "idimitrov.dev";
+            name = "techbros";
             version = "1.0";
             src = ./.;
             nativeBuildInputs = with pkgs; [
@@ -105,7 +105,7 @@
             inherit inputs pkgs;
             modules = [
               {
-                devenv.root = "/home/ivand/src/idimitrov.dev";
+                devenv.root = "/home/ivand/src/techbros";
                 languages = {
                   haskell = {
                     enable = true;

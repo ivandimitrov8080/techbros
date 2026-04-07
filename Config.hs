@@ -42,7 +42,7 @@ readConfig = do
   currentDir <- getCurrentDirectory
   host <- pack <$> getEnvDefault "PGHOST" "localhost"
   jwtKeyFile <- getEnvDefault "JWT_KEY_FILE" "jwt.key"
-  glueHost <- pack <$> getEnvDefault "GLUE_HOST" "idimitrov.dev"
+  glueHost <- pack <$> getEnvDefault "GLUE_HOST" "localhost"
   environment <- pack <$> getEnvDefault "GLUE_ENV" "production"
   staticFiles <- pack <$> getEnvDefault "GLUE_STATIC" (currentDir ++ "/_site")
   defaultDescription <- pack <$> getEnvDefault "GLUE_DEFAULT_DESCRIPTON" "Software Development journal with logs on Java, TypeScript, NixOS, Haskell, Elm..."

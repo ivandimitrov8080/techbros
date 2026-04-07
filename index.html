@@ -1,6 +1,66 @@
 ---
 title: Начало
-description: Нишови публикации за софтуерна разработка
+description: TechBros -- Компютърен и GSM сервиз. Професионален ремонт на телефони, лаптопи, компютри и геймърски аксесоари.
 ---
 
-<h2>Добре дошли</h2>
+<div class="hero">
+  <img
+    src="/static/images/office-view.jpg"
+    alt="Сервиз TechBros"
+    class="hero-image"
+  />
+  <div class="hero-text">
+    <h2>Компютърен и GSM сервиз</h2>
+    <p>
+      Професионален ремонт на телефони, лаптопи, настолни компютри и геймърски
+      аксесоари. Бързо, качествено и с гаранция.
+    </p>
+  </div>
+</div>
+
+<div class="services-overview">
+  <h2>Нашите услуги</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <img src="/static/images/phone.jpg" alt="Ремонт на телефони" />
+      <h3>Ремонт на телефони</h3>
+      <p>
+        Смяна на екрани, батерии, зарядни гнезда. Работим с всички марки --
+        iPhone, Samsung, Xiaomi и други.
+      </p>
+    </div>
+    <div class="service-card">
+      <img src="/static/images/laptop.jpg" alt="Ремонт на лаптопи" />
+      <h3>Ремонт на лаптопи</h3>
+      <p>
+        Диагностика, смяна на термопаста, надграждане на RAM и SSD, ремонт на
+        платки.
+      </p>
+    </div>
+    <div class="service-card">
+      <img src="/static/images/gaming-pc.jpg" alt="Гейминг компютри" />
+      <h3>Гейминг компютри</h3>
+      <p>
+        Сглобяване по поръчка, ремонт и надграждане. Оптимална производителност
+        за вашия бюджет.
+      </p>
+    </div>
+    <div class="service-card">
+      <img
+        src="/static/images/gaming-controller.jpg"
+        alt="Геймърски аксесоари"
+      />
+      <h3>Геймърски аксесоари</h3>
+      <p>
+        Ремонт на контролери за PlayStation, Xbox и Nintendo Switch. Stick
+        drift, бутони, Bluetooth.
+      </p>
+    </div>
+  </div>
+</div>
+
+<h2>Категории</h2>
+$partial("templates/category-list.html")$
+
+<h2>Последни публикации</h2>
+$partial("templates/post-list.html")$
